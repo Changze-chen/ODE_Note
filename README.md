@@ -1,0 +1,1 @@
+25-26年秋季平行班常微分方程笔记，教师：张国华，考试题目参见：https://www.bananaspace.org/wiki/%E7%94%A8%E6%88%B7:Solution/_%E8%AF%95%E5%8D%B7:_%E5%B8%B8%E5%BE%AE%E5%88%86%E6%96%B9%E7%A8%8B/%E8%AF%95%E5%8D%B7_(%E4%B8%8D%E5%90%AB%E6%9E%97%E4%BC%9F)
